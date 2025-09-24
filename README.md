@@ -13,21 +13,21 @@ The model uses the following features:
 
 ### Categorical Features:
 
-**sex**
+**▸ sex**
 
-**education**
+**▸ education**
 
-**marital-status**
+**▸ marital-status**
 
-**workclass**
+**▸ workclass**
 
-**occupation**
+**▸ occupation**
 
 ### Continuous Features:
 
-**age**
+**▸ age**
 
-**hours-per-week**
+**▸ hours-per-week**
 
 ### Target Label:
 
@@ -54,17 +54,17 @@ The combined tensor is fed through a sequence of linear layers with ReLU activat
 ## ⚙️ Requirements
 The project requires the following Python libraries. You can install them using pip:
 
-**torch:** This is the main library you used for building and training your neural network.
+**▪  torch:** This is the main library you used for building and training your neural network.
 
-**pandas:** You used this for loading and managing your data in a DataFrame.
+**▪  pandas:** You used this for loading and managing your data in a DataFrame.
 
-**scikit-learn:** You used this specifically for splitting your data into training and testing sets.
+**▪  scikit-learn:** You used this specifically for splitting your data into training and testing sets.
 
-**numpy:** This was used for numerical operations, especially for stacking your data arrays before converting them to tensors.
+**▪  numpy:** This was used for numerical operations, especially for stacking your data arrays before converting them to tensors.
 
-**matplotlib:** You used this for plotting the graph of your training loss.
+**▪  matplotlib:** You used this for plotting the graph of your training loss.
 
-**time:** This is a standard Python library you used to measure how long the training process took.
+**▪  time:** This is a standard Python library you used to measure how long the training process took.
 ## 🚀 How to Run
 Ensure you have Python and the required libraries installed.
 
@@ -75,9 +75,9 @@ Open and run the workshop1.ipynb Jupyter Notebook. The cells are ordered to perf
 ## 📊 Results
 After training for 300 epochs, the model achieves the following performance on the test set:
 
-**Cross-Entropy Loss: ~0.278**
+**◦ Cross-Entropy Loss: ~0.278**
 
-**Accuracy: ~88.08%**
+**◦ Accuracy: ~88.08%**
 
 ## ✨ Predicting New Data
 The notebook includes a predict_new() function to make predictions on a single, new data point. You can provide an individual's information, and the function will return the predicted income label (0 or 1).
